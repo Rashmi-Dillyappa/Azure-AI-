@@ -1,0 +1,180 @@
+Regression → predicts NUMBERS
+
+Split data → teach + test
+
+MAE → average mistake  --mean absolute error --like error vale and average it
+
+MSE → big mistakes punished---mean square error--so square the value and find avg and it gives bigger value not good rite 
+
+RMSE → error in real units---again make 1 square root and bring back to normal avg 
+
+R² → how well pattern is learned---this is where how much did AI understood the pattern 
+
+so now again add more scenario like weekends weekday etc etc until it reaches predict  to near value to actual value !!
+1️⃣ How do we ACTUALLY split data? (no magic, very simple)
+Imagine you have 12 days of ice-cream data.
+
+We simply do this 👇
+
+👉 Randomly pick
+
+8 days → to TEACH
+
+4 days → to TEST
+
+That’s it.
+No logic, no maths — just random.
+
+Example
+All data (12 days):
+
+Day	Temp	Ice creams
+1	51	1
+2	52	0
+3	65	14
+4	67	14
+5	69	20
+6	70	23
+7	72	23
+8	73	22
+9	75	26
+10	78	26
+11	81	30
+12	83	36
+Split like this 👇
+Training (teach computer):
+
+Days: 1, 3, 5, 7, 9, 11
+Testing (secret exam):
+
+Days: 2, 4, 6, 8, 10, 12
+💡 Why split?
+Because if you test using the same data you taught → computer can memorize, not learn.
+
+2️⃣ Ok… model missed by 3 ice creams. THEN WHAT? 🤔
+Good question 👏
+
+Example:
+
+Actual sales = 30
+
+Predicted sales = 27
+
+Error = 3
+
+Now what?
+
+We DON’T punish it.
+We just measure how bad it is.
+That’s where MAE, MSE, RMSE, R² come in.
+
+Think of them as different report cards 📝
+
+3️⃣ MAE – Mean Absolute Error (most important ⭐)
+Full form:
+Mean Absolute Error
+
+Meaning (kid language):
+👉 “On average, how many ice creams did I miss?”
+
+How to calculate (VERY EASY)
+Let’s say for 4 test days:
+
+Day	Actual	Predicted	Error
+A	20	18	2
+B	23	20	3
+C	26	28	2
+D	30	27	3
+Step 1: Take only positive errors
+
+2, 3, 2, 3
+Step 2: Average
+
+(2+3+2+3) ÷ 4 = 2.5
+✅ MAE = 2.5 ice creams
+
+Meaning:
+
+“On average, I’m wrong by ~2.5 ice creams”
+
+4️⃣ MSE – Mean Squared Error (big mistakes hurt more 😵)
+Full form:
+Mean Squared Error
+
+Why this exists?
+To punish BIG mistakes.
+
+How it works
+Take same errors:
+
+2, 3, 2, 3
+Square them:
+
+4, 9, 4, 9
+Now average:
+
+(4+9+4+9) ÷ 4 = 6.5
+✅ MSE = 6.5
+
+📌 Bigger errors = MUCH bigger punishment
+
+5️⃣ RMSE – Root Mean Squared Error (human-friendly)
+Full form:
+Root Mean Squared Error
+
+Why?
+MSE number looks weird. RMSE brings it back to ice cream units 🍦
+
+How?
+Just square root of MSE:
+
+√6.5 ≈ 2.55
+✅ RMSE ≈ 2.55 ice creams
+
+Meaning:
+
+“Usually I miss by around 2–3 ice creams”
+
+6️⃣ R² – Did the model understand the pattern? ⭐⭐⭐
+Meaning (NO maths):
+👉 “How well did you understand the trend?”
+
+1.0 → Perfect student 🌟
+
+0.9 → Very good
+
+0.5 → Meh
+
+0.1 → Didn’t understand at all
+
+In ice cream case:
+
+Temperature ↑ → Ice cream ↑
+Very clear pattern → high R²
+
+7️⃣ NOW your biggest question 💡
+“What does REPEAT mean?”
+It means:
+
+Try a new line
+
+Add more features (like weekend / weekday)
+
+Use a different algorithm
+
+Then again:
+
+Split data
+
+Train
+
+Test
+
+Measure MAE / RMSE
+
+Pick the best one
+
+Exactly like:
+
+“I’ll practice maths again using a better method”
+
